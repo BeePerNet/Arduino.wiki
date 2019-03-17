@@ -20,8 +20,8 @@ The solution that I am using to communicate with my GPS using an arduino
 		
 3. Drivers
 
-   * Use arduino divers as usual
-   * For Nano, I have a CH340C chip, [the drivers is there](http://www.wch.cn/downloads/file/65.html)
+   * Use Arduino drivers as usual
+   * For Nano using a CH340C chip, [the drivers is there](http://www.wch.cn/downloads/file/65.html)
 
 4. Software
 
