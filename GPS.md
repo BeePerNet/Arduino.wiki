@@ -5,8 +5,6 @@ The solution that I am using to communicate with my GPS using an arduino
 
 2. Connect the GPS with the arduino
 
-   ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54491543-b70e3780-4895-11e9-935a-c691ef5f4cc6.png)
-
    1. Connect the TX of the GPS to the TX of the arduino. Using only 3.3V of the GPS in the 5V pin is working. The threshold of the arduino is below 3.3V.
 
    2. Connect the RX of the GPS with the RX of the Arduino (Check of you have to use a voltage divider)  
