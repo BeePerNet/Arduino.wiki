@@ -14,7 +14,7 @@ The solution that I am using to communicate with my GPS using an arduino
 
    4. Connect the 3.3V pin of the GPS to any external 3.3V regulated provider. I do not use the 3.3V of the Arduino because the GPS could draw 80mA and the Arduino provide 50mA on the 3.3V pins.
 
-   5. Connect the reset pin to ground to disable the Arduino chip. (Optional)
+   5. Connect the reset pin to ground to disable the Arduino chip. (Optional) With this, you do not need any sketch.
 		
 3. Drivers
 
