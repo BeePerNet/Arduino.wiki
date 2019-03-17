@@ -27,6 +27,7 @@ The solution that I am using to communicate with my GPS using an arduino
 
    Use the software provided with your GPD or any NMEA Serial compatible software
 
-   * [For Sparkfun GPS](http://cdn.sparkfun.com/datasheets/Sensors/GPS/GPS%20Viewer%20-%20Customer%20Release.exe)
-   * [VisualGPSView](http://www.visualgps.net/#visualgpsview-content)
+   * [For Sparkfun GPS](http://cdn.sparkfun.com/datasheets/Sensors/GPS/GPS%20Viewer%20-%20Customer%20Release.exe).
+   * [VisualGPSView](http://www.visualgps.net/#visualgpsview-content).
+   * Any serial software like Putty, you will get NMEA strings.
 
