@@ -12,7 +12,7 @@ The solution that I am using to communicate with my GPS using an arduino
 
    3. Connect the ground of the GPS with the ground the Arduino
 
-   4. Connect the 3.3V pin of the GPS to any external 3.3V regulated provider. I do not use the 3.3V of the Arduino because the GPS could draw 80mA.
+   4. Connect the 3.3V pin of the GPS to any external 3.3V regulated provider. I do not use the 3.3V of the Arduino because the GPS could draw 80mA and the Arduino provide 50mA on the 3.3V pins.
 		
 3. Drivers
 
