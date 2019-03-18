@@ -7,7 +7,7 @@ The solution that I am using to communicate with my GPS using an arduino
 
    1. Connect the TX of the GPS to the TX of the arduino. Using only 3.3V of the GPS in the 5V pin is working. The threshold of the arduino is below 3.3V.
 
-   2. Connect the RX of the GPS with the RX of the Arduino (Check of you have to use a voltage divider)  
+   2. Connect the RX of the GPS with the RX of the Arduino (Check if you have to use a voltage divider)  
       [See: how to convert UART voltage from 5v to 3.3v](https://electronics.stackexchange.com/questions/186168/how-to-convert-uart-voltage-from-5v-to-3-3v)
 
    3. Connect the ground of the GPS with the ground the Arduino.
@@ -15,6 +15,8 @@ The solution that I am using to communicate with my GPS using an arduino
    4. Connect the VCC pin of the GPS to the 3.3V pin of the Arduino or any external 3.3V regulated provider. The GPS could draw 80mA and the Arduino provide 150mA on the 3.3V pins.
 
    5. Connect the reset pin to ground to disable the Arduino chip. (Optional) With this, you do not need any sketch.
+
+   This is what I use for an Arduino with CH340C and a Venus GPS Logger of SparkFun (GPS-10920)
 
       ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54501573-74337a80-48fc-11e9-9a1a-b9a34270e228.png)
       ![GPS Connect_schéma](https://user-images.githubusercontent.com/46988275/54501575-75fd3e00-48fc-11e9-9e4e-e576f0261cda.png)
