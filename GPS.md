@@ -18,8 +18,8 @@ The solution that I am using to communicate with my GPS using an arduino
 
    This is what I use for an Arduino with CH340C and a Venus GPS Logger of SparkFun (GPS-10920)
 
-      ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54501573-74337a80-48fc-11e9-9a1a-b9a34270e228.png)
-      ![GPS Connect_schéma](https://user-images.githubusercontent.com/46988275/54501575-75fd3e00-48fc-11e9-9e4e-e576f0261cda.png)
+      ![GPS Connect_schéma](https://user-images.githubusercontent.com/46988275/54585619-f43b0c80-49f0-11e9-8d16-e31befca4394.png)
+      ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54585620-f43b0c80-49f0-11e9-9903-d899c4a2d371.png)
 		
 3. Drivers
 
