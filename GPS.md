@@ -14,12 +14,12 @@ The solution that I am using to communicate with my GPS using an arduino
 
    4. Connect the VCC pin of the GPS to the 3.3V pin of the Arduino or any external 3.3V regulated provider. The GPS could draw 80mA and the Arduino provide 150mA on the 3.3V pins.
 
-   5. Connect the reset pin to ground to disable the Arduino chip. (Optional) With this, you do not need any sketch.
+   5. Connect the reset pin to ground with a 5.1K resistance to disable the Arduino chip and keep low consumption. (Optional) With this, you do not need any sketch.
 
    This is what I use for an Arduino with CH340C and a Venus GPS Logger of SparkFun (GPS-10920)
 
-      ![GPS Connect_schéma](https://user-images.githubusercontent.com/46988275/54585619-f43b0c80-49f0-11e9-8d16-e31befca4394.png)
-      ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54585620-f43b0c80-49f0-11e9-9903-d899c4a2d371.png)
+      ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54647487-0bbdd800-4a79-11e9-8500-a2c001f90201.png)
+      ![GPS Connect_schéma](https://user-images.githubusercontent.com/46988275/54647488-0bbdd800-4a79-11e9-8756-a7f423a0847e.png)
 		
 3. Drivers
 
