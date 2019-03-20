@@ -1,11 +1,11 @@
-The solution that I am using to communicate with my GPS using an arduino
+How to communicate with an NMEA GPS using an Arduino.
 
-1. Clean the sketch of the arduino to be able to communicate directly with the UART  
+1. Clean the sketch of the Arduino to be able to communicate directly with the UART if you are not using option at step 2.5.
    [https://github.com/BeePerNet/Arduino/tree/master/Empty](https://github.com/BeePerNet/Arduino/tree/master/Empty)
 
-2. Connect the GPS with the arduino
+2. Connect the GPS with the Arduino
 
-   1. Connect the TX of the GPS to the TX of the arduino. Using only 3.3V of the GPS in the 5V pin is working. The threshold of the arduino is below 3.3V.
+   1. Connect the TX of the GPS to the TX of the Arduino. Using only 3.3V of the GPS in the 5V pin is working. The threshold of the Arduino is below 3.3V.
 
    2. Connect the RX of the GPS with the RX of the Arduino (Check if you have to use a voltage divider)  
       [See: how to convert UART voltage from 5v to 3.3v](https://electronics.stackexchange.com/questions/186168/how-to-convert-uart-voltage-from-5v-to-3-3v)
