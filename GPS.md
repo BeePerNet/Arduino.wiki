@@ -24,11 +24,11 @@ The solution that I am using to communicate with my GPS using an arduino
 3. Drivers
 
    * Use Arduino drivers as usual
-   * For Nano using a CH340C chip, [the drivers is there](http://www.wch.cn/downloads/file/65.html)
+   * For Nano with a CH340C chip, [the drivers is there](http://www.wch.cn/downloads/file/65.html)
 
 4. Software
 
-   Use the software provided with your GPD or any NMEA Serial compatible software
+   Use the software provided with your GPS or any NMEA Serial compatible software
 
    * [For Sparkfun GPS](http://cdn.sparkfun.com/datasheets/Sensors/GPS/GPS%20Viewer%20-%20Customer%20Release.exe).
    * [VisualGPSView](http://www.visualgps.net/#visualgpsview-content).
