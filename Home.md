@@ -1,5 +1,5 @@
 Arduino wiki!
 
-* [GPS](../wiki/GPS)
+* Communication GPS NMEA ([FR](../wiki/GPS-FR)) ([EN](../wiki/GPS))
 
 
