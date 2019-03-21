@@ -1,4 +1,4 @@
-Welcome to the Arduino wiki!
+Arduino wiki!
 
 * [GPS](../wiki/GPS)
 
