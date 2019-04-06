@@ -18,8 +18,7 @@ How to communicate with an NMEA GPS using an Arduino.
 
    This is what I use for an Arduino with CH340C and a Venus GPS Logger of SparkFun (GPS-10920)
 
-      ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/54647487-0bbdd800-4a79-11e9-8500-a2c001f90201.png)
-      ![GPS Connect_schéma](https://user-images.githubusercontent.com/46988275/54647488-0bbdd800-4a79-11e9-8756-a7f423a0847e.png)
+      ![GPS Connect_bb](https://user-images.githubusercontent.com/46988275/55673827-3c747e80-587b-11e9-8533-2e4912f96cc6.png)
 		
 3. Drivers
 
